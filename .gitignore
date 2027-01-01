@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Poids du modèle (jamais dans git — ~250 Go max)
+models/
+
+# Build exe
+build/
+dist/
+*.spec
+*.exe
+
+# Secrets
+.env
